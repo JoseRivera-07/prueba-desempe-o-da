@@ -17,6 +17,8 @@ engine = create_engine(
     f"{os.getenv('DB_NAME')}"
 )
 
+
+
 # Leemos los archivos CSV
 dim_tiempo = pd.read_csv("../data/dim_tiempo.csv", encoding="utf-8", encoding_errors="ignore")
 
