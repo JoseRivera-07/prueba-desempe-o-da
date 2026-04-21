@@ -1,0 +1,75 @@
+location_key,city,state,country,territory
+1,NYC,NY,USA,Unknown
+2,Reims,,France,EMEA
+3,Paris,,France,EMEA
+4,Pasadena,CA,USA,Unknown
+5,San Francisco,CA,USA,Unknown
+6,Burlingame,CA,USA,Unknown
+7,Lille,,France,EMEA
+8,Bergen,,Norway,EMEA
+9,Melbourne,Victoria,Australia,APAC
+10,Newark,NJ,USA,Unknown
+11,Bridgewater,CT,USA,Unknown
+12,Nantes,,France,EMEA
+13,Cambridge,MA,USA,Unknown
+14,Helsinki,,Finland,EMEA
+15,Stavern,,Norway,EMEA
+16,Allentown,PA,USA,Unknown
+17,Salzburg,,Austria,EMEA
+18,Chatswood,NSW,Australia,APAC
+19,New Bedford,MA,USA,Unknown
+20,Liverpool,,UK,EMEA
+21,Madrid,,Spain,EMEA
+22,Lule,,Sweden,EMEA
+23,Singapore,,Singapore,Japan
+24,South Brisbane,Queensland,Australia,APAC
+25,Philadelphia,PA,USA,Unknown
+26,Lyon,,France,EMEA
+27,Vancouver,BC,Canada,Unknown
+28,Burbank,CA,USA,Unknown
+29,New Haven,CT,USA,Unknown
+30,Minato-ku,Tokyo,Japan,Japan
+31,Torino,,Italy,EMEA
+32,Boras,,Sweden,EMEA
+33,Versailles,,France,EMEA
+34,San Rafael,CA,USA,Unknown
+35,Nashua,NH,USA,Unknown
+36,Brickhaven,MA,USA,Unknown
+37,North Sydney,NSW,Australia,APAC
+38,Montreal,Quebec,Canada,Unknown
+39,Osaka,Osaka,Japan,Japan
+40,White Plains,NY,USA,Unknown
+41,Kobenhavn,,Denmark,EMEA
+42,London,,UK,EMEA
+43,Toulouse,,France,EMEA
+44,Barcelona,,Spain,EMEA
+45,Los Angeles,CA,USA,Unknown
+46,San Diego,CA,USA,Unknown
+47,Bruxelles,,Belgium,EMEA
+48,Tsawassen,BC,Canada,Unknown
+49,Boston,MA,USA,Unknown
+50,Cowes,Isle of Wight,UK,EMEA
+51,Oulu,,Finland,EMEA
+52,San Jose,CA,USA,Unknown
+53,Graz,,Austria,EMEA
+54,Makati City,,Philippines,Japan
+55,Marseille,,France,EMEA
+56,Koln,,Germany,EMEA
+57,Gensve,,Switzerland,EMEA
+58,Reggio Emilia,,Italy,EMEA
+59,Frankfurt,,Germany,EMEA
+60,Espoo,,Finland,EMEA
+61,Dublin,,Ireland,EMEA
+62,Manchester,,UK,EMEA
+63,Aaarhus,,Denmark,EMEA
+64,Glendale,CA,USA,Unknown
+65,Sevilla,,Spain,EMEA
+66,Brisbane,CA,USA,Unknown
+67,Strasbourg,,France,EMEA
+68,Las Vegas,NV,USA,Unknown
+69,Oslo,,Norway,EMEA
+70,Bergamo,,Italy,EMEA
+71,Glen Waverly,Victoria,Australia,APAC
+72,Glendale,CT,USA,Unknown
+73,Munich,,Germany,EMEA
+74,Charleroi,,Belgium,EMEA
